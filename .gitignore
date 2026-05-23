@@ -1,0 +1,4 @@
+users_db.json
+
+__pycache__/
+*.pyc
